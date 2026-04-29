@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.Section{
+  width:auto;
+  height: 500px;
+  display: flex;
+  flex-direction: row;
+  overflow-x:scroll;
+  border:1px solid red;
+  margin-top:24px ;
+  gap:20px;
+
+}
+  .slide {
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  gap: 20px;
+  position: relative;
+}
+.slide>div{
+    display: flex;
+    flex-direction: row;
+}
+.slide>div>img{
+    display: flex;
+    width:auto;
+    height:500px;
+    border-radius: 20px;
+}
+.CardText{
+    width: 322px;
+    height:88px;
+    position: absolute;
+    padding: 20px;
+
+}
+.CardText>:first-child{
+    font-size:12px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 700;
+    color:#B64400 ;
+}
+.CardText>:nth-child(2){
+    font-size:26px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 700;
+    color:#1D1D1F ;
+}
+.CardText>:nth-child(3){
+    font-size:18px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 400;
+    color:#1D1D1F;
+}
+.header{
+    width:auto;
+    height:558px;
+    border: 1px solid red;
+    margin-top: 60px;
+}
+.Personalization{
+    width:40%;
+    height:34px;
+    border: 1px solid red;
+    display: flex;
+    gap:4px ;
+}
+.Personalization>:first-child{
+    font-size:18px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 400;
+    color:#1D1D1F;
+    background: -moz-linear-gradient(90deg, );
+}
+.Personalization>:nth-child(2){
+    font-size:18px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 400;
+    color:#1D1D1F;
+    background: -moz-linear-gradient(90deg, );
+}
+.section2{
+    width:auto;
+    height:500px;
+    border: 1px solid red;
+    margin-top: 24px;
+    overflow-x: scroll;
+}
+.slide2 {
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  gap: 20px;
+  position: relative;
+}
+.Image1{
+    background-image: url(images/back1.jpg);
+    background-size: cover;
+    width:400px;
+    height:auto
+}
+.Background{
+    width:313px;
+    height:500px;
+    background-color:white;
+    position: relative;
+}
+.Background>img{
+    width:230px;
+    height:230px;
+    position: absolute;
+    left:41.5px;
+    top:71px;
+}
+.TextBox1{
+     width:257px;
+    height:109px;
+    z-index: 2;
+    position: absolute;
+    top:359px;
+    left:28px;
+
+}
+.FreeEngraving{
+     width:257px;
+    height:61px;
+    gap:6px;
+}
+.FreeEngraving>:first-child{
+    height:15px;
+     font-size:12px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 700;
+    color:#B64400 ;
+}
+.FreeEngraving>:nth-child(2){
+    height:20px;
+    font-size:18px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 700;
+    color:#1D1D1F ;
+}
+.LastText{
+    width:257px;
+    height:16px;
+    font-size:14px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 400;
+    color:#1D1D1F;
+    padding-top:32px ;
+}
+.header3{
+     width:auto;
+    height:558px;
+    border:1px solid green;
+    margin-top:60px;
+}
+.section3{
+    width:auto;
+    height:500px;
+    display: flex;
+    overflow-x: scroll;
+    border: 1px solid blue;
+    top:24px;
+}
+.slide3{
+  gap:20px;
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  position: relative;
+}
+.image2{
+    background-image: url(images/back2.jpg);
+    background-size: cover;
+    width:400px;
+    height:auto
+}
+.ItemBox{
+    width:253px;
+    height:58px;
+    border: 1px solid blue;
+    margin-top:301px;
+    margin-inline: auto;
+    display: flex;
+    overflow-x: scroll;
+    align-items: center;
+    justify-content: center;
+}
+.ItemBox>img{
+    width:12px;
+    height:12px;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 656px;
+    height:100%;
+    border: 1px solid green;
+    gap: 10px;
+}
+.box1{
+    width:313px;
+    height:240px;
+    background-color:gray;
+    position: relative;
+    border-radius:18px;
+
+}
+.Text{
+     width:238px;
+    height:84px;
+    font-size:22px ;
+    font-family: "Inter", sans-serif;
+    font-style: Bold;
+    font-weight: 700;
+    color:#1D1D1F ;
+    margin-inline: auto;
+    margin-top: 82px;
+
+}
+.whiteBox{
+    width:480px;
+    height:500px;
+    border: 1px solid blue;
+    background-color: antiquewhite;
+    position: relative;
+
+}
+.whiteBox>img{
+    width:100%;
+    height:auto;
+    position: absolute;
+}
